@@ -39,9 +39,8 @@ A desktop app that manages staff and calculates monthly pay for offices in sever
 
 **Also**
 
-- [doomsday-watch](https://github.com/DavidCOAlmagro/doomsday-watch): checks a cinema website and messages me when a film appears. Python and GitHub Actions.
+- [doomsday-watch](https://github.com/DavidCOAlmagro/doomsday-watch): checked a cinema website and messaged me when a film went on sale. Python and GitHub Actions.
 - [Software Engineering II project](https://github.com/igrt08-uclm/2026-ISO2-3A1.02): a Java client-server app to manage appointments, clinical orders and reports in a radiology service. In a team of six, I set up the Maven modules and the continuous integration, and keep the decision log.
-- Loopover: a puzzle solver in Java with a 64-bit board and several search algorithms. The code is private because the course is still running.
 
 ## What I use
 
